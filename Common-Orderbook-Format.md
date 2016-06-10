@@ -1,4 +1,3 @@
-## Common Orderbook Format
 
 ```json
 {
