@@ -1,0 +1,6 @@
+## Common Orderbook Format
+
+```
+{
+}
+```
