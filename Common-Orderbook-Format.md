@@ -1,6 +1,5 @@
 ## Common Orderbook Format
 
-### Orderebook
 ```json
 {
   "exchange": "tradedango",
