@@ -9,7 +9,7 @@
   "asks": [ {"quantity": "2.3",
              "price": "4.23" },
             {"quantity": "12.3",
-             "price": "4.25" } ]
+             "price": "4.25" } ],
   "bids": [ {"quantity": "15.3",
              "price": "4.21" },
             {"quantity": "3.3",
