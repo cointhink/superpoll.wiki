@@ -3,8 +3,8 @@
 ```json
 {
   "exchange": "tradedango",
-  "date": "iso8601",
-  "currencies":  { "base": "btc", "quote": "eth"},
+  "date": "2016-06-10T09:28:00Z",
+  "currencies": { "base": "btc", "quote": "eth"},
   "asks": [ {"quantity": "2.3",
                 "price": "4.23" },
             {"quantity": "12.3",
