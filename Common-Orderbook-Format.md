@@ -5,7 +5,7 @@
 {
   "exchange": "tradedango",
   "date": "iso8601",
-  "assets": ["btc", "eth"],
+  "market":  { "base": "btc", "quote": "eth"},
   "asks": [offer, offer]
   "bids": [offer, offer]
 }
