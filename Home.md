@@ -1,4 +1,4 @@
 Welcome to the superpoll wiki!
 
-* [[Common Orderbook Format]]
+* [[Common Orderbook Object]]
 * [[Exchange Object]]
