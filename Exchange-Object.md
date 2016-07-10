@@ -10,6 +10,7 @@
 
 market_pairs function returns the [[Common Orderbook Object]]
 
+#### poloniex example
 poloniex market_pairs (special case. one url returns all markets)
 ```javascript
 (function(body){
