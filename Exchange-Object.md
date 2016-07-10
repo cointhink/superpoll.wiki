@@ -2,7 +2,7 @@
 {
   "name": "poloniex",
   "markets": { "url": "",
-               "format": "(function(body){return market_list})"
+               "format": "(function(body){return [market]})"
              },
   "market_pairs": {"url": "",
                    "format": "(function(body) { return market_pairs })"},
@@ -10,6 +10,7 @@
                "format": "(function(exchange, market, bidsaks) { return offers })"}
 }
 ```
+markets function returns an array of `{base: "", quote: ""}`
 
 market_pairs function returns the [[Common Orderbook Object]]
 
