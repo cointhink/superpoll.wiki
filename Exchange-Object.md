@@ -7,3 +7,19 @@
                "format": "function(exchange, market, bidsaks) { return offers }"}
 }
 ```
+
+poloniex market_pairs
+```
+(function(body){
+  return Object.keys(body).map(
+          function(market){ 
+               var bidsasks = body[market]; 
+               pair = market.split("_"); 
+              return { exchange: exchange.id, 
+                       market: {base: pair[0], quote: pair[1]}, 
+                       bids: bidsasks.bids, 
+                       asks: bidsasks.asks
+                      }
+            })
+})
+```
