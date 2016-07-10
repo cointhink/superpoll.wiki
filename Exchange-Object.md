@@ -1,16 +1,19 @@
 ```json
 {
   "name": "poloniex",
-  "markets": { "url": "",
+  "markets": {
+               "url": "",
                "format": "(function(body){return [market]})"
              },
-  "market_pairs": {"url": "",
-                   "format": "(function(body) { return market_pairs })"},
-  "orderbook":{"url": "",
-               "format": "(function(exchange, market, bidsaks) { return offers })"}
+  "orderbook": { 
+                 "format": "(function(body){ return })"
+               },
+  "offers": {
+              "url": "",
+              "format": "(function(exchange, market, bidsaks) { return offers })"}
 }
 ```
-markets function returns an array of `{base: "", quote: ""}`
+markets function returns `[ {base: "", quote: "", url: ""} ]`
 
 market_pairs function returns the [[Common Orderbook Object]]
 
