@@ -8,6 +8,8 @@
 }
 ```
 
+market_pairs function returns the [[Common Orderbook Object]]
+
 poloniex market_pairs
 ```javascript
 (function(body){
