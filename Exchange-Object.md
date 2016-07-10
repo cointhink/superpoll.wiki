@@ -9,7 +9,7 @@
 ```
 
 poloniex market_pairs
-```
+```javascript
 (function(body){
   return Object.keys(body).map(
           function(market){ 
