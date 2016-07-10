@@ -1,10 +1,13 @@
 ```json
 {
   "name": "poloniex",
+  "markets": { "url": "",
+               "format": "(function(body){return market_list})"
+             },
   "market_pairs": {"url": "",
-                   "format": "function(result) { return market_pairs }"},
+                   "format": "(function(body) { return market_pairs })"},
   "orderbook":{"url": "",
-               "format": "function(exchange, market, bidsaks) { return offers }"}
+               "format": "(function(exchange, market, bidsaks) { return offers })"}
 }
 ```
 
