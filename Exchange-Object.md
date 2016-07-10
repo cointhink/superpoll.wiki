@@ -10,7 +10,7 @@
 
 market_pairs function returns the [[Common Orderbook Object]]
 
-poloniex market_pairs
+poloniex market_pairs (special case. one url returns all markets)
 ```javascript
 (function(body){
   return Object.keys(body).map(
@@ -23,5 +23,12 @@ poloniex market_pairs
                        asks: bidsasks.asks
                       }
             })
+})
+```
+
+poloniex orderbook format (special case)
+```javascript
+(function(offer){
+  return {price: offer[0], quantity: offer[1]}
 })
 ```
