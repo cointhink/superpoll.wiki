@@ -1,6 +1,11 @@
 Welcome to the superpoll wiki!
 
+## Objects
 * [[Common Orderbook Object]]
 * [[Exchange Object]]
-* [[Derivatives]
+
+## Derivatives
+* [[Volatility]]
+* [[Flocking]] (with first mover detection)
+
 
